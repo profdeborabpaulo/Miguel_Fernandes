@@ -2,9 +2,9 @@
 
 ## Sobre o projeto
 
-Este repositório reúne o desenvolvimento de um projeto acadêmico elaborado por Miguel Fernandes.
+Este repositório reúne o desenvolvimento de um projeto acadêmico.
 
-O projeto faz parte de sua trajetória de aprendizado e desenvolvimento na área de tecnologia e programação.
+O projeto consiste na melhoria de um aplicativo com base em um código gerado com auxilio de orientadora.
 
 ## Objetivos
 
@@ -15,24 +15,10 @@ O projeto faz parte de sua trajetória de aprendizado e desenvolvimento na área
 
 ## Tecnologias utilizadas
 
-*Informações pendentes de confirmação a partir dos arquivos do projeto.*
-
-## Estrutura do projeto
-
-```text
-Miguel_Fernandes/
-└── src/
-    └── app/
-```
-
-## Como executar
-
-As instruções de instalação e execução serão adicionadas após a análise dos arquivos e da configuração do projeto.
+- React Native | Expo + Expo Router
+- TypeScript (React)
+- Git | Github
 
 ## Autor
 
 **Miguel Fernandes**
-
----
-
-*Documentação inicial. Este README será atualizado conforme a análise e a evolução do projeto.*
