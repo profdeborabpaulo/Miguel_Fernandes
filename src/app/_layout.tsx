@@ -1,20 +1,26 @@
-// Importar o componente que controla a navegação (rotas)
 import { Stack } from 'expo-router';
 
 export default function Layout( ) {
   return(
-    <Stack>
+    <Stack
+      screenOptions={{
+        headerStyle: { backgroundColor: '#121212' },
+        headerTintColor: '#ffffff',
+        headerTitleStyle: { fontWeight: 'bold' },
+        contentStyle: { backgroundColor: '#121212' },
+      }}
+    >
       <Stack.Screen
       name='index'
       options={{
-        title:  "Agendador de Tarefas",
+        title:  "VibeList",
       }}
       />
 
       <Stack.Screen
       name='nova-tarefa'
       options={{
-        title: "Nova Tarefa",
+        title: "Nova Missão",
       }}
       />
     </Stack>
